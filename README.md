@@ -1,23 +1,22 @@
-# TokoWA — Katalog & Checkout WhatsApp, Sekali Bayar
+# TokoWA — Katalog + Checkout WhatsApp
 
-**Pembeli pilih produk → klik checkout → pesanan rapi masuk WhatsApp kamu.** Tanpa aplikasi, tanpa langganan bulanan, tanpa ribet.
+Pelanggan pilih produk sendiri, masukin keranjang, checkout sekali klik — order rapi langsung masuk WhatsApp kamu, total sudah kehitung. Nggak perlu chat satu-satu lagi.
 
-## Coba gratis
-Buka `free/index.html` di browser. Isi nama toko, nomor WA, daftar produk. Katalog langsung jadi.
+**Coba demonya:** https://rizqunbw.github.io/tokowa/
 
-## Fitur
+## Mau dibikinin versi usaha kamu?
+Halaman booking + katalog WhatsApp terima-beres, disesuaikan isi, tampilan, dan alur usaha kamu. Preview dulu sebelum bayar.
+
+- Full **Rp600.000** / DP **Rp300.000**, jadi hari ini juga
+- Produk digital lain (template seller, pack booking, Discord kit): https://lynk.id/rizqunbw
+- Jasa lain: https://fastwork.id/user/rizqunbw
+
+## Fitur demo
 - Katalog produk + stok
-- Keranjang belanja
-- Checkout WhatsApp otomatis (pesanan + total terhitung)
-- Bahasa Indonesia, jalan di HP
-- Satu file, bisa di-hosting gratis (GitHub Pages)
+- Keranjang + hitung total otomatis
+- Checkout WhatsApp format rapi
+- Mobile-first, pembeli nggak perlu install aplikasi
 
-## TokoWA Pro — Rp49.000 sekali bayar
-Salin invoice sekali klik, panduan pasang di GitHub Pages, update selamanya.
-Beli di Lynk: https://lynk.id/rizqunbw (cari "TokoWA")
+Catatan jujur: ini halaman katalog + checkout ke WhatsApp, bukan payment gateway. Pembayaran tetap antara kamu dan pembeli (transfer/e-wallet/COD) seperti biasa.
 
-## English
-TokoWA turns any phone into a WhatsApp storefront: product catalog, cart, and one-tap WhatsApp checkout in a single HTML file. Free lite here, Pro version on Lynk/Gumroad.
-
-## License
-Free lite: MIT. Pro: commercial use for your own shop, no resale.
+— Rizqu, Jakarta Selatan
